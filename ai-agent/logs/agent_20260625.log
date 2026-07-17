@@ -1,0 +1,518 @@
+2026-06-25 00:35:15,507 | INFO | Starting Browser Automation Task
+2026-06-25 00:35:15,525 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-9' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 00:35:15,687 | ERROR | Execution Failed: 
+2026-06-25 00:35:15,688 | INFO | Browser Closed
+2026-06-25 00:48:18,957 | INFO | Starting Browser Automation Task
+2026-06-25 00:48:18,958 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 00:48:18,966 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 00:48:18,966 | INFO | Browser Closed
+2026-06-25 00:48:21,057 | INFO | Starting Browser Automation Task
+2026-06-25 00:48:21,057 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-10' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 00:48:21,061 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 00:48:21,061 | INFO | Browser Closed
+2026-06-25 01:01:31,066 | INFO | Starting Browser Automation Task
+2026-06-25 01:01:31,067 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:01:31,075 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:01:31,075 | INFO | Browser Closed
+2026-06-25 01:01:32,397 | INFO | Starting Browser Automation Task
+2026-06-25 01:01:32,398 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-10' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:01:32,403 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:01:32,403 | INFO | Browser Closed
+2026-06-25 01:09:58,003 | INFO | Starting Browser Automation Task
+2026-06-25 01:09:58,005 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:09:58,017 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:09:58,017 | INFO | Browser Closed
+2026-06-25 01:10:05,400 | INFO | Starting Browser Automation Task
+2026-06-25 01:10:05,400 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-11' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:10:05,403 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:10:05,403 | INFO | Browser Closed
+2026-06-25 01:10:07,456 | INFO | Starting Browser Automation Task
+2026-06-25 01:10:07,458 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-13' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:10:07,463 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:10:07,464 | INFO | Browser Closed
+2026-06-25 01:11:23,032 | INFO | Starting Browser Automation Task
+2026-06-25 01:11:23,033 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-19' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:11:23,035 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:11:23,036 | INFO | Browser Closed
+2026-06-25 01:11:24,196 | INFO | Starting Browser Automation Task
+2026-06-25 01:11:24,196 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-21' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:11:24,200 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:11:24,200 | INFO | Browser Closed
+2026-06-25 01:11:25,572 | INFO | Starting Browser Automation Task
+2026-06-25 01:11:25,573 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-23' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:11:25,576 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:11:25,576 | INFO | Browser Closed
+2026-06-25 01:12:49,104 | INFO | Starting Browser Automation Task
+2026-06-25 01:12:49,105 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-5' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:12:49,111 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:12:49,112 | INFO | Browser Closed
+2026-06-25 01:17:17,450 | INFO | Starting Browser Automation Task
+2026-06-25 01:17:17,451 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:17:17,461 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:17:17,462 | INFO | Browser Closed
+2026-06-25 01:17:25,188 | INFO | Starting Browser Automation Task
+2026-06-25 01:17:25,188 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-11' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:17:25,192 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:17:25,192 | INFO | Browser Closed
+2026-06-25 01:17:25,817 | INFO | Starting Browser Automation Task
+2026-06-25 01:17:25,818 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-13' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:17:25,822 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:17:25,823 | INFO | Browser Closed
+2026-06-25 01:19:46,496 | INFO | Starting Browser Automation Task
+2026-06-25 01:19:46,497 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-8' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:19:46,503 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:19:46,503 | INFO | Browser Closed
+2026-06-25 01:22:03,843 | INFO | Starting Browser Automation Task
+2026-06-25 01:22:03,844 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-11' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:22:03,847 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:22:03,848 | INFO | Browser Closed
+2026-06-25 01:22:04,311 | INFO | Starting Browser Automation Task
+2026-06-25 01:22:04,313 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-13' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:22:04,316 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:22:04,316 | INFO | Browser Closed
+2026-06-25 01:22:04,531 | INFO | Starting Browser Automation Task
+2026-06-25 01:22:04,532 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-15' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:22:04,535 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:22:04,535 | INFO | Browser Closed
+2026-06-25 01:22:04,724 | INFO | Starting Browser Automation Task
+2026-06-25 01:22:04,725 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-17' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-25 01:22:04,728 | ERROR | Execution Failed: NotImplementedError()
+2026-06-25 01:22:04,728 | INFO | Browser Closed
+2026-06-25 01:30:59,302 | INFO | Starting Browser Automation Task
+2026-06-25 01:30:59,917 | INFO | Step 1 Started
+2026-06-25 01:30:59,917 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:31:01,495 | INFO | Step 1 Completed
+2026-06-25 01:31:01,495 | INFO | Task Execution Completed
+2026-06-25 01:31:01,596 | INFO | Browser Closed
+2026-06-25 01:33:09,667 | INFO | Starting Browser Automation Task
+2026-06-25 01:33:10,308 | INFO | Step 1 Started
+2026-06-25 01:33:10,309 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:33:11,772 | INFO | Step 1 Completed
+2026-06-25 01:33:11,772 | INFO | Step 2 Started
+2026-06-25 01:33:11,772 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-25 01:33:11,809 | INFO | Step 2 Completed
+2026-06-25 01:33:11,809 | INFO | Step 3 Started
+2026-06-25 01:33:11,809 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-25 01:33:11,892 | INFO | Step 3 Completed
+2026-06-25 01:33:11,892 | INFO | Task Execution Completed
+2026-06-25 01:33:11,996 | INFO | Browser Closed
+2026-06-25 01:35:07,569 | INFO | Starting Browser Automation Task
+2026-06-25 01:35:08,171 | INFO | Step 1 Started
+2026-06-25 01:35:08,171 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:35:09,620 | INFO | Step 1 Completed
+2026-06-25 01:35:09,620 | INFO | Step 2 Started
+2026-06-25 01:35:09,620 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-25 01:35:09,636 | INFO | Step 2 Completed
+2026-06-25 01:35:09,637 | INFO | Step 3 Started
+2026-06-25 01:35:09,637 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-25 01:35:09,685 | INFO | Step 3 Completed
+2026-06-25 01:35:09,686 | INFO | Task Execution Completed
+2026-06-25 01:35:09,780 | INFO | Browser Closed
+2026-06-25 01:39:04,736 | INFO | Starting Browser Automation Task
+2026-06-25 01:39:06,709 | INFO | Step 1 Started
+2026-06-25 01:39:06,709 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:39:08,693 | INFO | Step 1 Completed
+2026-06-25 01:39:08,693 | INFO | Step 2 Started
+2026-06-25 01:39:08,694 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-25 01:39:08,719 | INFO | Step 2 Completed
+2026-06-25 01:39:08,720 | INFO | Step 3 Started
+2026-06-25 01:39:08,720 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-25 01:39:08,794 | INFO | Step 3 Completed
+2026-06-25 01:39:08,794 | INFO | Task Execution Completed
+2026-06-25 01:39:09,239 | INFO | Browser Closed
+2026-06-25 01:40:50,239 | INFO | Starting Browser Automation Task
+2026-06-25 01:40:51,283 | INFO | Step 1 Started
+2026-06-25 01:40:51,284 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:40:53,159 | INFO | Step 1 Completed
+2026-06-25 01:40:53,160 | INFO | Step 2 Started
+2026-06-25 01:40:53,160 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'the search button'}
+2026-06-25 01:41:03,185 | ERROR | Step 2 Failed: {'success': False, 'action': 'click', 'selector': 'the search button', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("the search button") to be visible\n'}
+2026-06-25 01:41:03,186 | INFO | Step 3 Started
+2026-06-25 01:41:03,186 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-25 01:41:03,195 | INFO | Step 3 Completed
+2026-06-25 01:41:03,195 | INFO | Step 4 Started
+2026-06-25 01:41:03,196 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-25 01:41:03,227 | INFO | Step 4 Completed
+2026-06-25 01:41:03,227 | INFO | Step 5 Started
+2026-06-25 01:41:03,229 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'first paragraph summary text'}
+2026-06-25 01:41:13,239 | ERROR | Step 5 Failed: {'success': False, 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("first paragraph summary text") to be visible\n'}
+2026-06-25 01:41:13,239 | INFO | Task Execution Completed
+2026-06-25 01:41:13,564 | INFO | Browser Closed
+2026-06-25 01:41:56,924 | INFO | Starting Browser Automation Task
+2026-06-25 01:41:57,824 | INFO | Step 1 Started
+2026-06-25 01:41:57,824 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-25 01:41:59,702 | INFO | Step 1 Completed
+2026-06-25 01:41:59,703 | INFO | Step 2 Started
+2026-06-25 01:41:59,703 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'the search button'}
+2026-06-25 01:42:09,710 | ERROR | Step 2 Failed: {'success': False, 'action': 'click', 'selector': 'the search button', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("the search button") to be visible\n'}
+2026-06-25 01:42:09,710 | INFO | Step 3 Started
+2026-06-25 01:42:09,711 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-25 01:42:09,719 | INFO | Step 3 Completed
+2026-06-25 01:42:09,720 | INFO | Step 4 Started
+2026-06-25 01:42:09,721 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-25 01:42:09,750 | INFO | Step 4 Completed
+2026-06-25 01:42:09,750 | INFO | Step 5 Started
+2026-06-25 01:42:09,750 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'first paragraph summary text'}
+2026-06-25 01:42:19,762 | ERROR | Step 5 Failed: {'success': False, 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("first paragraph summary text") to be visible\n'}
+2026-06-25 01:42:19,762 | INFO | Task Execution Completed
+2026-06-25 01:42:20,068 | INFO | Browser Closed

@@ -1,0 +1,277 @@
+2026-06-26 02:03:04,125 | INFO | Starting Browser Automation Task
+2026-06-26 02:03:04,139 | ERROR | Task exception was never retrieved
+future: <Task finished name='Task-5' coro=<Connection.run() done, defined at C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\browser-automation-agent\ai-agent\venv\Lib\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\subprocess.py", line 223, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 1708, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ramakrishnan\AppData\Local\Programs\Python\Python311\Lib\asyncio\base_events.py", line 503, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-06-26 02:03:04,290 | ERROR | Execution Failed: NotImplementedError()
+2026-06-26 02:03:04,291 | INFO | Browser Closed
+2026-06-26 02:04:23,190 | INFO | Starting Browser Automation Task
+2026-06-26 02:04:29,115 | INFO | Step 1 Started
+2026-06-26 02:04:29,115 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.wikipedia.org'}
+2026-06-26 02:04:35,847 | INFO | Step 1 Completed
+2026-06-26 02:04:35,848 | INFO | Step 2 Started
+2026-06-26 02:04:35,848 | INFO | Executing Action: extract_title | Data: {'action': 'extract_title'}
+2026-06-26 02:04:35,876 | INFO | Step 2 Completed
+2026-06-26 02:04:35,876 | INFO | Step 3 Started
+2026-06-26 02:04:35,878 | INFO | Executing Action: extract_text | Data: {'action': 'extract_text', 'selector': 'h1'}
+2026-06-26 02:04:35,972 | INFO | Step 3 Completed
+2026-06-26 02:04:35,972 | INFO | Task Execution Completed
+2026-06-26 02:04:36,693 | INFO | Browser Closed
+2026-06-26 02:07:16,908 | INFO | Starting Browser Automation Task
+2026-06-26 02:07:18,668 | INFO | Step 1 Started
+2026-06-26 02:07:18,668 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:07:24,112 | INFO | Step 1 Completed
+2026-06-26 02:07:24,114 | INFO | Step 2 Started
+2026-06-26 02:07:24,114 | INFO | Executing Action: screenshot | Data: {'action': 'screenshot'}
+2026-06-26 02:07:24,654 | INFO | Step 2 Completed
+2026-06-26 02:07:24,654 | INFO | Task Execution Completed
+2026-06-26 02:07:25,350 | INFO | Browser Closed
+2026-06-26 02:08:48,127 | INFO | Starting Browser Automation Task
+2026-06-26 02:08:51,069 | INFO | Step 1 Started
+2026-06-26 02:08:51,069 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:09:01,604 | INFO | Step 1 Completed
+2026-06-26 02:09:01,604 | INFO | Step 2 Started
+2026-06-26 02:09:01,606 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"'}
+2026-06-26 02:09:01,630 | ERROR | Step 2 Failed: {'success': False, 'action': 'click', 'selector': 'input[name="search_query"', 'error': 'Page.wait_for_selector: Unexpected token "" while parsing css selector "input[name="search_query"". Did you mean to CSS.escape it?\nCall log:\n  - waiting for input[name="search_query" to be visible\n'}
+2026-06-26 02:09:01,630 | INFO | Step 3 Started
+2026-06-26 02:09:01,631 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button'}
+2026-06-26 02:09:06,363 | ERROR | Step 3 Failed: {'success': False, 'action': 'click', 'selector': 'button', 'error': 'Page.wait_for_selector: Target page, context or browser has been closed\nCall log:\n  - waiting for locator("button") to be visible\n    13 × locator resolved to 53 elements. Proceeding with the first one: <button id="button" aria-label="Back" class="style-scope yt-icon-button">…</button>\n'}
+2026-06-26 02:09:06,364 | INFO | Task Execution Completed
+2026-06-26 02:09:07,095 | INFO | Browser Closed
+2026-06-26 02:14:20,109 | INFO | Starting Browser Automation Task
+2026-06-26 02:14:21,161 | INFO | Step 1 Started
+2026-06-26 02:14:21,162 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:14:25,636 | INFO | Step 1 Completed
+2026-06-26 02:14:25,636 | INFO | Step 2 Started
+2026-06-26 02:14:25,636 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:14:25,774 | INFO | Step 2 Completed
+2026-06-26 02:14:25,774 | INFO | Step 3 Started
+2026-06-26 02:14:25,774 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:14:35,791 | ERROR | Step 3 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:14:35,791 | INFO | Task Execution Completed
+2026-06-26 02:14:36,236 | INFO | Browser Closed
+2026-06-26 02:16:23,304 | INFO | Starting Browser Automation Task
+2026-06-26 02:16:24,348 | INFO | Step 1 Started
+2026-06-26 02:16:24,348 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:16:28,236 | INFO | Step 1 Completed
+2026-06-26 02:16:28,236 | INFO | Step 2 Started
+2026-06-26 02:16:28,237 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:16:28,323 | INFO | Step 2 Completed
+2026-06-26 02:16:28,323 | INFO | Step 3 Started
+2026-06-26 02:16:28,323 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:16:38,346 | ERROR | Step 3 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:16:38,347 | INFO | Task Execution Completed
+2026-06-26 02:16:38,736 | INFO | Browser Closed
+2026-06-26 02:19:14,115 | INFO | Starting Browser Automation Task
+2026-06-26 02:19:15,457 | INFO | Step 1 Started
+2026-06-26 02:19:15,458 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:19:19,748 | INFO | Step 1 Completed
+2026-06-26 02:19:19,748 | INFO | Step 2 Started
+2026-06-26 02:19:19,748 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:19:19,992 | INFO | Step 2 Completed
+2026-06-26 02:19:19,992 | INFO | Step 3 Started
+2026-06-26 02:19:19,992 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:19:30,010 | ERROR | Step 3 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:19:30,010 | INFO | Task Execution Completed
+2026-06-26 02:19:30,574 | INFO | Browser Closed
+2026-06-26 02:20:20,535 | INFO | Starting Browser Automation Task
+2026-06-26 02:20:23,460 | INFO | Step 1 Started
+2026-06-26 02:20:23,460 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:20:26,905 | INFO | Step 1 Completed
+2026-06-26 02:20:26,907 | INFO | Step 2 Started
+2026-06-26 02:20:26,907 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:20:30,093 | INFO | Step 2 Completed
+2026-06-26 02:20:30,093 | INFO | Step 3 Started
+2026-06-26 02:20:30,094 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:20:30,096 | ERROR | Step 3 Exception: KeyError('selector')
+2026-06-26 02:20:30,097 | INFO | Step 4 Started
+2026-06-26 02:20:30,097 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:20:40,116 | ERROR | Step 4 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:20:40,116 | INFO | Task Execution Completed
+2026-06-26 02:20:40,667 | INFO | Browser Closed
+2026-06-26 02:20:53,550 | INFO | Starting Browser Automation Task
+2026-06-26 02:20:54,537 | INFO | Step 1 Started
+2026-06-26 02:20:54,538 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:20:58,466 | INFO | Step 1 Completed
+2026-06-26 02:20:58,468 | INFO | Step 2 Started
+2026-06-26 02:20:58,468 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:20:58,739 | INFO | Step 2 Completed
+2026-06-26 02:20:58,739 | INFO | Step 3 Started
+2026-06-26 02:20:58,739 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:20:58,740 | ERROR | Step 3 Exception: KeyError('selector')
+2026-06-26 02:20:58,740 | INFO | Step 4 Started
+2026-06-26 02:20:58,740 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:21:08,762 | ERROR | Step 4 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:21:08,763 | INFO | Task Execution Completed
+2026-06-26 02:21:09,757 | INFO | Browser Closed
+2026-06-26 02:22:54,080 | INFO | Starting Browser Automation Task
+2026-06-26 02:22:55,010 | INFO | Step 1 Started
+2026-06-26 02:22:55,011 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:22:59,887 | INFO | Step 1 Completed
+2026-06-26 02:22:59,888 | INFO | Step 2 Started
+2026-06-26 02:22:59,888 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:22:59,979 | INFO | Step 2 Completed
+2026-06-26 02:22:59,979 | INFO | Step 3 Started
+2026-06-26 02:22:59,979 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:22:59,982 | ERROR | Step 3 Exception: KeyError('selector')
+2026-06-26 02:22:59,982 | INFO | Step 4 Started
+2026-06-26 02:22:59,983 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:23:09,998 | ERROR | Step 4 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:23:09,998 | INFO | Task Execution Completed
+2026-06-26 02:23:10,378 | INFO | Browser Closed
+2026-06-26 02:26:20,806 | INFO | Starting Browser Automation Task
+2026-06-26 02:26:21,793 | INFO | Step 1 Started
+2026-06-26 02:26:21,794 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:26:26,392 | INFO | Step 1 Completed
+2026-06-26 02:26:26,392 | INFO | Step 2 Started
+2026-06-26 02:26:26,392 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:26:26,584 | INFO | Step 2 Completed
+2026-06-26 02:26:26,584 | INFO | Step 3 Started
+2026-06-26 02:26:26,584 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:26:26,633 | INFO | Step 3 Completed
+2026-06-26 02:26:26,633 | INFO | Step 4 Started
+2026-06-26 02:26:26,634 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'button#search-icon-legacy'}
+2026-06-26 02:26:36,656 | ERROR | Step 4 Failed: {'success': False, 'action': 'click', 'selector': 'button#search-icon-legacy', 'error': 'Page.wait_for_selector: Timeout 10000ms exceeded.\nCall log:\n  - waiting for locator("button#search-icon-legacy") to be visible\n'}
+2026-06-26 02:26:36,657 | INFO | Task Execution Completed
+2026-06-26 02:26:37,088 | INFO | Browser Closed
+2026-06-26 02:28:22,717 | INFO | Starting Browser Automation Task
+2026-06-26 02:28:24,371 | INFO | Step 1 Started
+2026-06-26 02:28:24,371 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:28:28,430 | INFO | Step 1 Completed
+2026-06-26 02:28:28,430 | INFO | Step 2 Started
+2026-06-26 02:28:28,431 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:28:28,566 | INFO | Step 2 Completed
+2026-06-26 02:28:28,566 | INFO | Step 3 Started
+2026-06-26 02:28:28,567 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:28:28,612 | INFO | Step 3 Completed
+2026-06-26 02:28:28,613 | INFO | Step 4 Started
+2026-06-26 02:28:28,613 | INFO | Executing Action: wait | Data: {'action': 'wait', 'seconds': 2}
+2026-06-26 02:28:30,628 | INFO | Step 4 Completed
+2026-06-26 02:28:30,629 | INFO | Step 5 Started
+2026-06-26 02:28:30,629 | INFO | Executing Action: screenshot | Data: {'action': 'screenshot'}
+2026-06-26 02:28:31,024 | INFO | Step 5 Completed
+2026-06-26 02:28:31,024 | INFO | Task Execution Completed
+2026-06-26 02:28:31,491 | INFO | Browser Closed
+2026-06-26 02:29:31,583 | INFO | Starting Browser Automation Task
+2026-06-26 02:29:32,573 | INFO | Step 1 Started
+2026-06-26 02:29:32,574 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:29:37,527 | INFO | Step 1 Completed
+2026-06-26 02:29:37,527 | INFO | Step 2 Started
+2026-06-26 02:29:37,527 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:29:37,619 | INFO | Step 2 Completed
+2026-06-26 02:29:37,619 | INFO | Step 3 Started
+2026-06-26 02:29:37,619 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:29:37,658 | INFO | Step 3 Completed
+2026-06-26 02:29:37,658 | INFO | Task Execution Completed
+2026-06-26 02:29:38,046 | INFO | Browser Closed
+2026-06-26 02:29:54,135 | INFO | Starting Browser Automation Task
+2026-06-26 02:29:55,024 | INFO | Step 1 Started
+2026-06-26 02:29:55,024 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:30:00,954 | INFO | Step 1 Completed
+2026-06-26 02:30:00,955 | INFO | Step 2 Started
+2026-06-26 02:30:00,955 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:30:01,077 | INFO | Step 2 Completed
+2026-06-26 02:30:01,078 | INFO | Step 3 Started
+2026-06-26 02:30:01,079 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:30:01,145 | INFO | Step 3 Completed
+2026-06-26 02:30:01,145 | INFO | Task Execution Completed
+2026-06-26 02:30:01,562 | INFO | Browser Closed
+2026-06-26 02:30:52,825 | INFO | Starting Browser Automation Task
+2026-06-26 02:30:53,674 | INFO | Step 1 Started
+2026-06-26 02:30:53,674 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:30:57,829 | INFO | Step 1 Completed
+2026-06-26 02:30:57,829 | INFO | Step 2 Started
+2026-06-26 02:30:57,829 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:30:57,920 | INFO | Step 2 Completed
+2026-06-26 02:30:57,920 | INFO | Step 3 Started
+2026-06-26 02:30:57,921 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:30:57,960 | INFO | Step 3 Completed
+2026-06-26 02:30:57,960 | INFO | Step 4 Started
+2026-06-26 02:30:57,961 | INFO | Executing Action: wait | Data: {'action': 'wait', 'seconds': 5}
+2026-06-26 02:31:02,956 | INFO | Step 4 Completed
+2026-06-26 02:31:02,956 | INFO | Task Execution Completed
+2026-06-26 02:31:03,305 | INFO | Browser Closed
+2026-06-26 02:31:20,022 | INFO | Starting Browser Automation Task
+2026-06-26 02:31:20,870 | INFO | Step 1 Started
+2026-06-26 02:31:20,870 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:31:25,191 | INFO | Step 1 Completed
+2026-06-26 02:31:25,191 | INFO | Step 2 Started
+2026-06-26 02:31:25,191 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:31:25,286 | INFO | Step 2 Completed
+2026-06-26 02:31:25,286 | INFO | Step 3 Started
+2026-06-26 02:31:25,287 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:31:25,325 | INFO | Step 3 Completed
+2026-06-26 02:31:25,327 | INFO | Step 4 Started
+2026-06-26 02:31:25,327 | INFO | Executing Action: wait | Data: {'action': 'wait', 'seconds': 5}
+2026-06-26 02:31:30,332 | INFO | Step 4 Completed
+2026-06-26 02:31:30,332 | INFO | Task Execution Completed
+2026-06-26 02:31:30,709 | INFO | Browser Closed
+2026-06-26 02:32:12,860 | INFO | Starting Browser Automation Task
+2026-06-26 02:32:13,691 | INFO | Step 1 Started
+2026-06-26 02:32:13,691 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:32:17,729 | INFO | Step 1 Completed
+2026-06-26 02:32:17,729 | INFO | Step 2 Started
+2026-06-26 02:32:17,730 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:32:17,822 | INFO | Step 2 Completed
+2026-06-26 02:32:17,824 | INFO | Step 3 Started
+2026-06-26 02:32:17,824 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:32:17,865 | INFO | Step 3 Completed
+2026-06-26 02:32:17,865 | INFO | Task Execution Completed
+2026-06-26 02:32:18,249 | INFO | Browser Closed
+2026-06-26 02:36:24,266 | INFO | Starting Browser Automation Task
+2026-06-26 02:36:25,166 | INFO | Step 1 Started
+2026-06-26 02:36:25,167 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:36:28,873 | INFO | Step 1 Completed
+2026-06-26 02:36:28,873 | INFO | Step 2 Started
+2026-06-26 02:36:28,874 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:36:28,992 | INFO | Step 2 Completed
+2026-06-26 02:36:28,993 | INFO | Step 3 Started
+2026-06-26 02:36:28,993 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'ChatGPT Tutorial'}
+2026-06-26 02:36:29,031 | INFO | Step 3 Completed
+2026-06-26 02:36:29,032 | INFO | Step 4 Started
+2026-06-26 02:36:29,032 | INFO | Executing Action: press_key | Data: {'action': 'press_key', 'key': 'Enter'}
+2026-06-26 02:36:29,131 | INFO | Step 4 Completed
+2026-06-26 02:36:29,132 | INFO | Task Execution Completed
+2026-06-26 02:36:29,528 | INFO | Browser Closed
+2026-06-26 02:38:26,128 | INFO | Starting Browser Automation Task
+2026-06-26 02:38:27,154 | INFO | Step 1 Started
+2026-06-26 02:38:27,155 | INFO | Executing Action: open_page | Data: {'action': 'open_page', 'url': 'https://www.youtube.com'}
+2026-06-26 02:38:32,100 | INFO | Step 1 Completed
+2026-06-26 02:38:32,100 | INFO | Step 2 Started
+2026-06-26 02:38:32,100 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'input[name="search_query"]'}
+2026-06-26 02:38:32,279 | INFO | Step 2 Completed
+2026-06-26 02:38:32,279 | INFO | Step 3 Started
+2026-06-26 02:38:32,279 | INFO | Executing Action: type_text | Data: {'action': 'type_text', 'selector': 'input[name="search_query"]', 'text': 'Python Tutorial'}
+2026-06-26 02:38:32,366 | INFO | Step 3 Completed
+2026-06-26 02:38:32,366 | INFO | Step 4 Started
+2026-06-26 02:38:32,366 | INFO | Executing Action: press_key | Data: {'action': 'press_key', 'key': 'Enter'}
+2026-06-26 02:38:32,429 | INFO | Step 4 Completed
+2026-06-26 02:38:32,430 | INFO | Step 5 Started
+2026-06-26 02:38:32,430 | INFO | Executing Action: wait | Data: {'action': 'wait', 'seconds': 5}
+2026-06-26 02:38:37,437 | INFO | Step 5 Completed
+2026-06-26 02:38:37,437 | INFO | Step 6 Started
+2026-06-26 02:38:37,438 | INFO | Executing Action: click | Data: {'action': 'click', 'selector': 'ytd-video-renderer:nth-of-type(1) a#thumbnail'}
+2026-06-26 02:38:37,535 | INFO | Step 6 Completed
+2026-06-26 02:38:37,536 | INFO | Step 7 Started
+2026-06-26 02:38:37,536 | INFO | Executing Action: wait | Data: {'action': 'wait', 'seconds': 10}
+2026-06-26 02:38:47,528 | INFO | Step 7 Completed
+2026-06-26 02:38:47,528 | INFO | Step 8 Started
+2026-06-26 02:38:47,529 | INFO | Executing Action: screenshot | Data: {'action': 'screenshot'}
+2026-06-26 02:38:48,175 | INFO | Step 8 Completed
+2026-06-26 02:38:48,177 | INFO | Task Execution Completed
+2026-06-26 02:38:48,695 | INFO | Browser Closed
